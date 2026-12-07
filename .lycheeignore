@@ -1,0 +1,2 @@
+# docs.redhat.com returns 403 Forbidden to automated link checkers
+^https://docs\.redhat\.com/

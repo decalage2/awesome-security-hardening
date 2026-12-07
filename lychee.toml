@@ -1,6 +1,0 @@
-# lychee configuration, loaded automatically by the "Links" and
-# "Links (Fail Fast)" workflows (lycheeverse/lychee-action).
-
-# docs.redhat.com returns 403 to lychee's default user agent
-# and to browser user agents, but accepts curl's.
-user_agent = "curl/8.5.0"
