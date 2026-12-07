@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [DoH DNS Security Records MCP](https://github.com/theluckystrike/doh-dns-security-records-mcp) - Open-source, zero-key Model Context Protocol server for inspecting live DNS-over-HTTPS records including SPF, DMARC, CAA, MX, and DNSSEC status.
 
 ## Tools to apply security hardening
 
