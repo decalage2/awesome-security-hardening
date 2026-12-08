@@ -194,6 +194,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 - [Kubernetes Multi-tenancy](https://kubernetes.io/docs/concepts/security/multi-tenancy/)
 - [Kubernetes blog - A Closer Look at NSA/CISA Kubernetes Hardening Guidance](https://kubernetes.io/blog/2021/10/05/nsa-cisa-kubernetes-hardening-guidance/#building-secure-container-images)
 - [ReynardSec - Docker Security – Step-by-Step Hardening (Docker Hardening)](https://reynardsec.com/en/docker-platform-security-step-by-step-hardening/) (2023)
+- [Terraform, Kubernetes, Docker Compose & GitHub Actions Security Hardening (2026)](https://bradley0710.github.io/shipvet/guides/iac-github-actions-security-hardening-guide.html) - Practical hardening reference for privileged Kubernetes pods, Docker socket mounts, Terraform public ACL/CIDR rules, and least-privilege CI pipelines.
 
 ## Services
 
