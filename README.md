@@ -343,6 +343,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 - [CIS Benchmarks Audit](https://github.com/finalduty/cis_benchmarks_audit) - bash script which performs tests against your CentOS system to give an indication of whether the running server may comply with the CIS v2.2.0 Benchmarks for CentOS (only CentOS 7 for now)
 - [CIS Debian Hardening](https://github.com/ovh/debian-cis) - Modular Debian 11/12/13 security hardening scripts based on [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks/) recommendations.
 - [VPS Security Audit Script](https://github.com/vernu/vps-audit) - A comprehensive Bash script for auditing the security and performance of your VPS (Virtual Private Server)
+- [linux-privilege-audit-engine](https://github.com/Ethan-da-Tech-Wizard/linux-privilege-audit-engine) - Read-only, zero-dependency Python stdlib auditor for root-run paths (systemd units/drop-ins/generators, udev, cron, sudoers, ld.so, /usr/local, and macOS launchd) modifiable by non-root users; sticky-bit, ACL, and symlink aware with JSON output and CI exit codes.
 
 ### Windows
 
