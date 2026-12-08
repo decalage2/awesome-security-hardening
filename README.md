@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [Orbit Security](https://github.com/CmfH009/Orbit-Security) - Open-source Python CLI and zero-backend browser RFC-8484 DoH scanner for DNS and perimeter hardening (DMARC, SPF 10-lookup trees, CAA, 52-provider dangling CNAME takeovers, crt.sh TLS/CT deltas) with BIND/Terraform fixpacks.
 
 ## Tools to apply security hardening
 
