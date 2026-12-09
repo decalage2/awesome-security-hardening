@@ -364,6 +364,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 - [CryptoLyzer](https://github.com/c0r0n3r/cryptolyzer) - Fast, flexible and comprehensive server cryptographic protocol (TLS, SSL, SSH, DNSSEC) and related setting (HTTP headers, DNS records) analyzer and fingerprint (JA3, HASSH tag) generator with Python API and CLI.
 - [SSLyze](https://github.com/nabla-c0d3/sslyze) - Fast and powerful SSL/TLS scanning library.
 - [testssl.sh](https://github.com/drwetter/testssl.sh) - Testing TLS/SSL encryption anywhere on any port
+- [x402.fored.id](https://x402.fored.id/) - 89+ pay-per-call (Base USDC x402) & Streamable HTTP [MCP](https://x402.fored.id/mcp) security hardening and audit APIs (173 MCP tools) covering TLS/X.509, DNSSEC/CAA/DANE, HTTP headers, CSP, CORS, Nginx/Caddy/Apache, SSH, systemd, and Docker/K8s configs.
 
 ### SSH
 
