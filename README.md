@@ -221,6 +221,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### Web Servers
 
 - [Cipherlist.eu - Strong Ciphers for Apache, nginx and Lighttpd](https://cipherlist.eu/)
+- [FORED.ID Instant TLS & Security Headers Audit](https://fored.id/audit) - Free 10-second live TLS certificate, HTTP security headers, and hardening scanner with copy-paste Nginx/Caddy/Cloudflare fix snippets (plus 250+ automated security audit APIs via [x402.fored.id](https://x402.fored.id)).
 
 #### Apache HTTP Server
 
