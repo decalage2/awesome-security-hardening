@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [mxwarden-spec](https://github.com/lerenhuan-hash/mxwarden-spec) - Open-source (MIT) zero-dependency CLI & GitHub Action to audit RFC 7208 SPF 10-lookup/void-lookup ceilings, DMARC enforcement policies, and RFC 5322 header alignment in CI/CD (PyPI & npm).
 
 ## Tools to apply security hardening
 
