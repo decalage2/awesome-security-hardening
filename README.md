@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [dmarc-rua-spf-cli](https://github.com/hanzili/dmarc-rua-spf-cli) - Zero-dependency offline Node.js CLI for parsing DMARC RUA XML/GZ aggregate reports, auditing RFC 7208 SPF 10-DNS-lookup limits, and generating DMARC, MTA-STS, TLS-RPT, and BIMI DNS records.
 
 ## Tools to apply security hardening
 
