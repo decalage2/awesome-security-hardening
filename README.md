@@ -369,6 +369,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 
 - [CryptoLyzer](https://github.com/c0r0n3r/cryptolyzer) - Fast, flexible and comprehensive server cryptographic protocol (TLS, SSL, SSH, DNSSEC) and related setting (HTTP headers, DNS records) analyzer and fingerprint (JA3, HASSH tag) generator with Python API and CLI.
 - [ssh-audit](https://github.com/arthepsy/ssh-audit) - SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)
+- [sshdlint](https://github.com/atg06/sshdlint) - offline checker for OpenSSH server configuration files (sshd_config): reports weak settings with severity and line number, follows Match blocks and OpenSSH defaults, text or JSON output
 
 ### Hardware - CPU - BIOS - UEFI
 
