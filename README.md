@@ -378,6 +378,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### Docker
 
 - [Docker Bench for Security](https://github.com/docker/docker-bench-security) - script that checks for dozens of common best-practices around deploying Docker containers in production, inspired by the CIS Docker Community Edition Benchmark v1.1.0.
+- [StackGuard](https://github.com/oriancy/stackguard) - local-first, zero-egress static security linter and deterministic Auto-Fix Diff tool for Docker Compose, MCP (`mcp.json`), n8n, nginx, Caddy, and Traefik configurations with SARIF 2.1.0 output (MIT CLI + offline browser checker)
 
 ### Cloud
 
