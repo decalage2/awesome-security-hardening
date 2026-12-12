@@ -73,6 +73,8 @@ This is work in progress: please contribute by sending your suggestions. You may
 
 ## Hardening Guide Collections
 
+- [money-agent-guard-mcp](https://github.com/mheci/money-agent-guard-mcp) - Zero-dependency AI Agent Security Firewall MCP server for prompt injection detection, SSRF validation, and secret redaction.
+
 - [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks/) (registration required)
 - [ANSSI Guides](https://messervices.cyber.gouv.fr/catalogue#guides?langues=EN)
 - [NSA Cybersecurity Advisories & Guidance](https://www.nsa.gov/Press-Room/Cybersecurity-Advisories-Guidance/)
