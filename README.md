@@ -331,6 +331,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ## Tools to check security hardening
 
 - [Chef InSpec](https://www.inspec.io/) - open-source testing framework by Chef that enables you to specify compliance, security, and other policy requirements. can run on Windows and many Linux distributions.
+- [money-agent-guard-mcp](https://github.com/mheci/money-agent-guard-mcp) - Open-source, zero-dependency AI agent security firewall and MCP server for checking prompt-injection risks, SSRF private-CIDR/DNS-rebinding exposure, and secret leakage.
 
 ### GNU/Linux
 
