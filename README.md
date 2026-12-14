@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) - Free browser DNS and email security posture checker for DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT records with no signup required.
 
 ## Tools to apply security hardening
 
