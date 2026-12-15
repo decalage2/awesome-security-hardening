@@ -351,6 +351,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 - [HardeningAuditor](https://github.com/cottinghamd/HardeningAuditor/) - Scripts for comparing Microsoft Windows compliance with the Australian ASD 1709 & Office 2016 Hardening Guides
 - [PingCastle](https://www.pingcastle.com/) - Tool to check the security of Active Directory
 - [MDE-AuditCheck](https://github.com/olafhartong/MDE-AuditCheck) - Tool to check that Windows audit settings are properly configured in the GPO for Microsoft Defender for Endpoint
+- [Windows Quick Security Check](https://github.com/JakeddoT/windows-quick-security-check) - free, read-only PowerShell script that checks Defender real-time protection and signature age, firewall profiles, BitLocker, days since the last update, RDP/NLA and SMBv1 on a Windows 10/11 machine, with PASS/WARN/FAIL output and an optional HTML report
 
 ### Network Devices
 
