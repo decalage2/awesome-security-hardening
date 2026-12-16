@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [SecPosture](https://secposture.packpasseu.com/?utm_source=github&utm_campaign=exp2-secposture-awesome-gh-v1) - Free zero-signup passive external DNS and HTTP security hygiene checker (SPF, DMARC, DKIM, CAA, TLS/HSTS, CSP, and security headers) with a transparent live [sample report](https://secposture.packpasseu.com/sample) (`packpasseu.com`, F, 32/100) and optional $19 remediation report.
 
 ## Tools to apply security hardening
 
