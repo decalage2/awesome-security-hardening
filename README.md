@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [secu.tools Mail](https://secu.tools/mail) - Free email authentication and deliverability checker for SPF, DKIM, and DMARC records, plus a client-side DMARC XML/GZ/ZIP aggregate report (RUA) inspector.
 
 ## Tools to apply security hardening
 
