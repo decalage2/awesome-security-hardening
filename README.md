@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [BuyerNova Cold Email Deliverability Checker](https://buyernova.com/tools/cold-email-deliverability-checker) - Free no-login browser tool that checks SPF (including the 10-DNS-lookup limit), DKIM, DMARC policy alignment, MX records, and BIMI configuration for sending domains.
 
 ## Tools to apply security hardening
 
