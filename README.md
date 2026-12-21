@@ -409,6 +409,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### TLS/SSL
 
 - [Mozilla SSL Configuration Generator](https://ssl-config.mozilla.org/)
+- [SSLCheck](https://github.com/mayleaf/sslcheck) - Open-source MIT CLI and web auditor (`sslcheck.mayleaf.dev`) that inspects live TLS 1.3 support, certificate chain/expiry, and HSTS headers.
 
 ### Cloud
 
