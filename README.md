@@ -343,6 +343,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 - [CIS Benchmarks Audit](https://github.com/finalduty/cis_benchmarks_audit) - bash script which performs tests against your CentOS system to give an indication of whether the running server may comply with the CIS v2.2.0 Benchmarks for CentOS (only CentOS 7 for now)
 - [CIS Debian Hardening](https://github.com/ovh/debian-cis) - Modular Debian 11/12/13 security hardening scripts based on [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks/) recommendations.
 - [VPS Security Audit Script](https://github.com/vernu/vps-audit) - A comprehensive Bash script for auditing the security and performance of your VPS (Virtual Private Server)
+- [server-check](https://github.com/ALSOPSS/server-check) - command-line check of a Linux server's effective SSH settings (read from `sshd -T`) and listening ports, with plain-English findings and the lines to fix them. Runs locally and sends nothing anywhere.
 
 ### Windows
 
