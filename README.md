@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [Xcelcor Email Security Checker](https://xcelcor.com/tools/email-security-checker) - Grades a domain's email hardening live from DNS: SPF, DKIM and DMARC, A to F, with the exact records to add. Free, no sign-up; also available as a JSON API.
 
 ## Tools to apply security hardening
 
