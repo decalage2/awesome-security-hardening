@@ -197,6 +197,8 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 
 ## Services
 
+- [SignetRoom CLI](https://github.com/karimdjermoun-svg/signetroom-cli) - Zero-dependency MIT CLI & GitHub Action for B2B Trust Center cryptographic posture checks (TLS, HSTS, CSP, DMARC, CAA, DNSSEC, security.txt)
+
 ### SSH
 
 - [NIST IR 7966 - Security of Interactive and Automated Access Management Using Secure Shell (SSH)](https://nvlpubs.nist.gov/nistpubs/ir/2015/NIST.IR.7966.pdf)
@@ -332,6 +334,9 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 
 - [Chef InSpec](https://www.inspec.io/) - open-source testing framework by Chef that enables you to specify compliance, security, and other policy requirements. can run on Windows and many Linux distributions.
 
+- [ScriptVouch CLI](https://github.com/karimdjermoun-svg/scriptvouch-cli) - Zero-dependency MIT CLI & GitHub Action for PCI DSS 4.0.1 (Req 6.4.3 & 11.6.1) payment-page script, CSP, and SRI integrity checks
+- [VeriSBOM CLI](https://github.com/karimdjermoun-svg/verisbom-cli) - Zero-dependency MIT CLI & GitHub Action for EU Cyber Resilience Act (CRA) SBOM, CycloneDX/SPDX, OSV/CISA KEV, and license clearance
+
 ### GNU/Linux
 
 - [Lynis](https://cisofy.com/lynis/) - script to check the configuration of Linux hosts
@@ -386,6 +391,8 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+
+- [DMARCPulse CLI](https://github.com/karimdjermoun-svg/dmarcpulse-cli) - Zero-dependency MIT CLI & GitHub Action for live DMARC, SPF 10-lookup, DKIM, BIMI, and MTA-STS DNS verification
 
 ## Tools to apply security hardening
 
