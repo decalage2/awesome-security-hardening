@@ -97,6 +97,7 @@ This is work in progress: please contribute by sending your suggestions. You may
 - [trimstray - Iptables Essentials: Common Firewall Rules and Commands](https://github.com/trimstray/iptables-essentials)
 - [Neo23x0/auditd](https://github.com/Neo23x0/auditd) - Best Practice Auditd Configuration
 - [CIRCL TR-83 - Linux Boot Hardening HOWTO](https://www.circl.lu/pub/tr-83/) - How to secure the boot sequence of your Linux based distribution (2024)
+- [Secure OS - Linux Hardening: The Threat-Model-First Guide](https://secure-os.org/articles/linux-hardening/) - sysctl baseline with what each key does and does not stop, AppArmor vs SELinux, kernel boot parameters, mount options, and a checklist grouped by threat model (2026)
 
 ### Red Hat Enterprise Linux - RHEL
 
