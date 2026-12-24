@@ -395,6 +395,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 
 - [Linux Server Hardener](https://github.com/pratiktri/server_init_harden) - for Debian/Ubuntu (2019)
 - [Bastille Linux](http://bastille-linux.sourceforge.net/) - outdated
+- [HearthAV](https://github.com/Adri6336/HearthAV) - Free, fast, and open source Linux desktop antivirus for detecting novel threats without signatures, intercepting malicious copied commands, managing a dynamic stateful firewall, running offline scans, and effectively doing everything it can to protect you against AI generated malware and intrusion attempts without relying on local or frontier LLMs directly. Its whitepaper is [here](https://github.com/Adri6336/HearthAV/blob/main/end-user%20HearthAV%20whitepaper.pdf).
 
 ### Windows
 
