@@ -331,6 +331,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ## Tools to check security hardening
 
 - [Chef InSpec](https://www.inspec.io/) - open-source testing framework by Chef that enables you to specify compliance, security, and other policy requirements. can run on Windows and many Linux distributions.
+- [HackerMe](https://hackerme.ai/) - free online website security scanner that checks a site from the outside, including HTTP headers and TLS/SSL, and explains each finding with steps to fix it
 
 ### GNU/Linux
 
