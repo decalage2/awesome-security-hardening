@@ -386,6 +386,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### DNS
 
 - [IntoDNS.ai](https://intodns.ai) - Free DNS and email security scanner. Checks SPF, DKIM, DMARC, DNSSEC, BIMI, MTA-STS configuration and provides AI-powered fix suggestions.
+- [remmap-dns-audit](https://github.com/remmapai/remmap-dns-audit) - Offline, zero-dependency auditor for BIND zone files, named.conf, Terraform DNS records, and JSON DNS snapshots, checking DNSSEC, SPF, DMARC, DKIM, CAA, open zone transfers, and open recursion, with SARIF 2.1.0 output.
 
 ## Tools to apply security hardening
 
