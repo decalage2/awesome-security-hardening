@@ -395,6 +395,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 
 - [Linux Server Hardener](https://github.com/pratiktri/server_init_harden) - for Debian/Ubuntu (2019)
 - [Bastille Linux](http://bastille-linux.sourceforge.net/) - outdated
+- [Neckrez SSH hardening generator](https://neckrez.tech/tools/sshd-config-generator) - browser tool that builds a hardened sshd_config for Ubuntu and Debian servers, with the commands to check and apply it
 
 ### Windows
 
