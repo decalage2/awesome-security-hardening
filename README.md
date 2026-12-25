@@ -168,6 +168,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 
 - [NIST SP 800-41 Rev 1 - Guidelines on Firewalls and Firewall Policy](https://www.nist.gov/publications/guidelines-firewalls-and-firewall-policy) (2009)
 - [trimstray - Iptables Essentials: Common Firewall Rules and Commands](https://github.com/trimstray/iptables-essentials)
+- [Cloudflare 隐藏源站 IP 防打实操](https://vpslu.com/reviews/cloudflare-hide-origin-ip-guide-2026-12.html) - Chinese guide, based on Cloudflare documentation, on proxying DNS, allowing only Cloudflare IP ranges on the origin firewall, Origin CA, and checking whether the origin can still be reached directly.
 
 ## Virtualization - VMware
 
