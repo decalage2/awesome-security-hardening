@@ -331,6 +331,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ## Tools to check security hardening
 
 - [Chef InSpec](https://www.inspec.io/) - open-source testing framework by Chef that enables you to specify compliance, security, and other policy requirements. can run on Windows and many Linux distributions.
+- [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - zero-egress, pure Python 3 stdlib GitHub Action and CLI for PR security/secret invariant checks, SARIF 2.1.0 alerts, and RFC 8032 Ed25519-signed EU DORA/NIS2/AI Act audit receipts.
 
 ### GNU/Linux
 
