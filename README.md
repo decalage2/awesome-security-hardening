@@ -245,6 +245,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 
 ### Mail Servers
 - [MDaemon - 15 Best Practices for Protecting Your Email](https://blog.mdaemon.com/15-best-practices-for-protecting-your-email-with-security-gateway) - Generic recommandations but based on MDaemon Security Gateway for Email Servers
+- [Domain Audit Starter](https://github.com/timothee1981/domain-audit-starter) - Zero-dependency Node.js CLI and free web checkers for SPF, DKIM, DMARC, MTA-STS, TLS-RPT, DNSSEC/CAA, and HTTP security headers.
 
 ### FTP Servers
 - [JSCAPE - Guide for securing FTP](https://www.jscape.com/blog/the-ultimate-guide-to-hardening-your-secure-file-transfer-server) - Generic recommandations but based on JSCAPE MFT Server
