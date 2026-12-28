@@ -82,6 +82,8 @@ This is work in progress: please contribute by sending your suggestions. You may
 - [Australian Cyber Security Center Publications](https://www.cyber.gov.au/about-us/view-all-content/publications)
 - [FIRST Best Practice Guide Library (BPGL)](https://www.first.org/resources/guides/)
 - [Harden the World](http://hardentheworld.org/) - a collection of hardening guidelines for devices, applications and OSs (mostly Apple for now).
+- [SMB Vulnerability Remediation Playbooks](https://github.com/camachosystems/smb-vuln-remediation-playbooks) - Step-by-step remediation playbooks for common recurring Windows, Linux, and network device vulnerability findings, with pre-change checks, verification steps, and rollback guidance.
+
 
 ## GNU/Linux
 
