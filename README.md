@@ -351,6 +351,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 - [HardeningAuditor](https://github.com/cottinghamd/HardeningAuditor/) - Scripts for comparing Microsoft Windows compliance with the Australian ASD 1709 & Office 2016 Hardening Guides
 - [PingCastle](https://www.pingcastle.com/) - Tool to check the security of Active Directory
 - [MDE-AuditCheck](https://github.com/olafhartong/MDE-AuditCheck) - Tool to check that Windows audit settings are properly configured in the GPO for Microsoft Defender for Endpoint
+- [OpenPCManager](https://github.com/web-casa/openPCManager) - Open-source offline-first Windows 10/11 security & PC manager with VBS/HVCI/BitLocker/LSA baseline checks, 6 reversible home hardening toggles, Microsoft Defender ASR/Controlled Folder Access/exclusion auditing, and IFEO/root-certificate persistence checks
 
 ### Network Devices
 
