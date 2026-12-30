@@ -364,6 +364,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 - [CryptoLyzer](https://github.com/c0r0n3r/cryptolyzer) - Fast, flexible and comprehensive server cryptographic protocol (TLS, SSL, SSH, DNSSEC) and related setting (HTTP headers, DNS records) analyzer and fingerprint (JA3, HASSH tag) generator with Python API and CLI.
 - [SSLyze](https://github.com/nabla-c0d3/sslyze) - Fast and powerful SSL/TLS scanning library.
 - [testssl.sh](https://github.com/drwetter/testssl.sh) - Testing TLS/SSL encryption anywhere on any port
+- [CertCliff 2027](https://github.com/NGrey9/certcliff-2027) - Offline, zero-dependency CLI, GitHub Action, and browser workbench for auditing TLS certificate chains and cert-manager manifests against CA/B Forum SC-081v3 short-lived certificate caps (100-day / 47-day), weak keys or signatures, and CA distrust transitions (MIT open core).
 
 ### SSH
 
