@@ -378,6 +378,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### Docker
 
 - [Docker Bench for Security](https://github.com/docker/docker-bench-security) - script that checks for dozens of common best-practices around deploying Docker containers in production, inspired by the CIS Docker Community Edition Benchmark v1.1.0.
+- [Docker Compose Security Auditor](https://anityalab.github.io/anitya-tools/docker-audit.html) - offline client-side MIT tool that statically audits docker-compose.yml files for exposed database/Redis ports, hardcoded secrets, privileged containers, and missing internal network isolation or memory limits.
 
 ### Cloud
 
