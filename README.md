@@ -331,6 +331,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ## Tools to check security hardening
 
 - [Chef InSpec](https://www.inspec.io/) - open-source testing framework by Chef that enables you to specify compliance, security, and other policy requirements. can run on Windows and many Linux distributions.
+- [personal-security](https://github.com/arpanps/personal-security) - Agent skill that audits personal accounts, devices, recovery paths, and smart-home access — read-only by default, evidence-backed findings, and an approval gate before any change.
 
 ### GNU/Linux
 
